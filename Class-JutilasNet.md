@@ -5,7 +5,8 @@ This class implements the singleton pattern, so to get the JutilasNet instance y
 > Example: `JutilasNet.getInstance()`.
 
 ## Methods
-* [public ServerSocket createServerSocket(int... portList) throws NetworkExcepiton](#public-serversocket-createserversocketint-portlist-throws-networkexcepiton)
+* [public ServerSocket createServerSocket(int... portList) throws NetworkExcepiton](#public-serversocket-createserversocketint-portlist
+* [boolean isAvailablePort(int port)](#boolean-isavailableportint-port)
 
 ***
 

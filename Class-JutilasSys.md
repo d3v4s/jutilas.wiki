@@ -7,19 +7,19 @@ This class implements the singleton pattern, so to get the JutilasSys instance y
 ## Methods
 
 * [***Get***](#get)
-  * [String getRunPath()]()
-  * [String getOsName()]()
-  * [String getOsArch()]()
-  * [String getOsUser()]()
-  * [String getPathUsrHome()]()
+  * [String getRunPath()](#string-getrunpath)
+  * [String getOsName()](#string-getosname)
+  * [String getOsArch()](#string-getosarch)
+  * [String getOsUser()](#string-getosuser)
+  * [String getPathUsrHome()](#string-getpathusrhome)
 
 * [***OS***](#os)
-  * [boolean isLinux()]()
-  * [boolean isMac()]()
-  * [boolean isWindows()]()
+  * [boolean isLinux()](#boolean-islinux)
+  * [boolean isMac()](#boolean-ismac)
+  * [boolean isWindows()](#boolean-iswindows)
 
 * [***Others***](#others)
-  * [double getSystemLoadAverage(int timeSleep)]()
+  * [double getSystemLoadAverage(int timeSleep)](#double-getsystemloadaverageint-timesleep)
 
 ***
 
