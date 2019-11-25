@@ -9,7 +9,9 @@ This class implements the singleton pattern, so to get the JutilasNet instance y
 
 ***
 
-### ```public ServerSocket createServerSocket(int... portList) throws NetworkExcepiton```
+#### `public ServerSocket createServerSocket(int... portList)`
+> `throws NetworkExcepiton`
+
 This method create a local socket with first available 
 
 **Parameters**:

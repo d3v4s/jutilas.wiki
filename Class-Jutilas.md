@@ -15,7 +15,7 @@ This class implements the singleton pattern, so to get the Jutilas instance you 
 
 * [***System***](#system)
   * [boolean openBrowser(String URL)](#boolean-openbrowserstring-url)
-  * [void openFileFromOS(String... path)](#void-openfilefromosstring-path)
+  * [boolean openFileFromOS(String... path)](#void-openfilefromosstring-path)
 
 * [***Files***](#files)
   * [void copyFile(String filePath, String toPath, CopyOption... copyOptions)](#void-copyfilestring-filepath-string-topath-copyoption-copyoptions)
@@ -147,10 +147,13 @@ Return true if success, false if `java.awt.Desktop` is not supported.
 
 ***
 
-#### `void openFileFromOS(String... path)`
+#### `boolean openFileFromOS(String... path)`
 > `throws IOException`
 
 This method opens the default application of the operating system, for open the file passed.
+
+**Return:**  
+Return true if success, false if `java.awt.Desktop` is not supported.
 
 **Parameters:**
 * **path**, path to file to be opened
