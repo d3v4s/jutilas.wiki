@@ -4,32 +4,63 @@ Jutilas is the class that contains the generic functions to develop an applicati
 This class implements the singleton pattern, so to get the Jutilas instance you need to use the `getInstance()` method.
 > Example: `Jutilas.getInstance()`.
 
-## Methods
+## Method
+[***Varius***](#varius)
 * [void sortIgnoreCase(List&lt;String&gt; list)](#void-sortignorecaseliststring-list)
-* [boolean openBrowser(String URL) throws IOException, URISyntaxException](#boolean-openbrowserstring-url)
 * [void setConf(String filePath, String param, String value, String head) throws FileException](#void-setconfstring-filepath-string-param-string-value-string-head)
+
+[***System***](#system)
+* [boolean openBrowser(String URL) throws IOException, URISyntaxException](#boolean-openbrowserstring-url)
+
+[***Files***](#files)
+* [void copyFile(String filePath, String toPath, CopyOption... copyOptions)](#void-copyfilestring-filepath-string-topath-copyoption-copyoptions)
 
 ***
 
-### ```void sortIgnoreCase(List<String> list)```
+## Varius
+### `void sortIgnoreCase(List<String> list)`
 This method order a String list while ignoring the difference between upper and lower case.
 
 > Example:
 > ```java
-> List<String> list = new ArrayList<String>();
+> List<String> list = new List<String>();
 > // insert elements on list
 > Jutilas.getInstance().sortIgnoreCase(list);
 > ```
 
 ***
 
-### ```boolean openBrowser(String URL)```
-> throws IOException, URISyntaxException
+### `void setConf(String filePath, String param, String value, String head)`
+> `throws FileException`
+
+This method sets a configuration, based on key and value, and saves it to the file.  
+Use the class ```java.util.Properties```.
+
+**Parameters**:
+* **filePath**, path to the file where you want to save the configurations
+* **param**, key of configuration to be save
+* **value**, value of configuration
+* **head**, header to be inserted in the file
+
+**Exceptions**:
+* **FileException**,  exception raised if an I/O error is returned while working on the file
+
+> Example:
+> ```java
+> Jutilas.getInstance().setConf("app.conf", "key", "val", "Configuration file");
+> ```
+
+***
+
+## System
+
+### `boolean openBrowser(String URL)`
+> `throws IOException, URISyntaxException`
 
 This method opens the default browser of the operating system, which will load the _URL_ passed as an argument.
 
 **Return:**  
-Return true if success, false if ```java.awt.Desktop``` is not supported.
+Return true if success, false if `java.awt.Desktop` is not supported.
 
 **Parameters:**
 * **URL**, url to be open in browser
@@ -45,21 +76,7 @@ Return true if success, false if ```java.awt.Desktop``` is not supported.
 
 ***
 
-### ```void setConf(String filePath, String param, String value, String head)```
-> throws FileException
+## File
 
-This method sets a configuration, based on key and value, and saves it to the file.
-
-**Parameters**:
-* **filePath**, path to the file where you want to save the configurations
-* **param**, key of configuration to be save
-* **value**, value of configuration
-* **head**, header to be inserted in the file
-
-**Exceptions**:
-* **FileException**,  exception raised if an I/O error is returned while working on the file
-
-> Example:
-> ```java
-> Jutilas.getInstance().setConf("app.conf", "key", "val", "Configuration file");
-> ```
+### `void copyFile(String filePath, String toPath, CopyOption... copyOptions)`
+> `throws FileException`
