@@ -7,6 +7,6 @@ Jutilas is a utils Java library, designed to help develop a java-based applicati
 * [JutilasNet](https://github.com/d3v4s/jutilas/wiki/Class-JutilasNet)
 * [JutilasSys](https://github.com/d3v4s/jutilas/wiki/Class-JutilasSys)
 
-## Exceptions:
-* [FileException](#)
-* [NetworkExcepiton](#)
+## [Exceptions](https://github.com/d3v4s/jutilas/wiki/Exceptions):
+* [FileException](https://github.com/d3v4s/jutilas/wiki/Exceptions#fileexception)
+* [NetworkExcepiton](https://github.com/d3v4s/jutilas/wiki/Exceptions#networkexception)
