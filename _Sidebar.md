@@ -12,4 +12,3 @@
 ## [Interfaces](https://github.com/d3v4s/jutilas/wiki/Interfaces):
 * [JutilasFunction](https://github.com/d3v4s/jutilas/wiki/Interfaces#jutilasfunction)
 
-***
