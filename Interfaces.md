@@ -1,6 +1,6 @@
 # Jutilas Interfaces
 
-* [JutilasFunction](https://github.com/d3v4s/jutilas/wiki/Interfaces#jutilasfunction)
+* [JutilasFunction](#jutilasfunction)
 
 ## JutilasFunction
 

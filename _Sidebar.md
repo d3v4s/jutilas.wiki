@@ -8,3 +8,6 @@
 ## [Exceptions](https://github.com/d3v4s/jutilas/wiki/Exceptions)
 * [FileException](https://github.com/d3v4s/jutilas/wiki/Exceptions#fileexception)
 * [NetworkExcepiton](https://github.com/d3v4s/jutilas/wiki/Exceptions#networkexcepiton)
+
+## [Interfaces](https://github.com/d3v4s/jutilas/wiki/Interfaces):
+* [JutilasFunction](https://github.com/d3v4s/jutilas/wiki/Interfaces#jutilasfunction)
