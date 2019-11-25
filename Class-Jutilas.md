@@ -5,7 +5,7 @@ This class implements the singleton pattern, so to get the Jutilas instance you 
 > Example: `Jutilas.getInstance()`.
 
 ## Methods
-* [void sortIgnoreCase(List&lt;String&gt; list)](#void-sortignorecaselist-list)
+* [void sortIgnoreCase(List&lt;String&gt; list)](#void-sortignorecaseliststring-list)
 * [boolean openBrowser(String URL) throws IOException, URISyntaxException](#boolean-openbrowserstring-url-throws-ioexception-urisyntaxexception)
 * [void setConf(String filePath, String param, String value, String head) throws FileException](#public-void-setconfstring-filepath-string-param-string-value-string-head-throws-fileexception)
 
