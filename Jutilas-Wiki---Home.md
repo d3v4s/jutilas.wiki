@@ -4,6 +4,6 @@ Jutilas is a utils Java library, designed to help develop a java-based applicati
 
 ## Classes
 
-* [Jutilas](#jutilas)
+* [Jutilas](https://github.com/d3v4s/jutilas/wiki/Class-Jutilas)
 * [JutilasNet](#jutilasnet)
 * [JutilasSys](#jutilassys)
