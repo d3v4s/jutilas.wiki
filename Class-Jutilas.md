@@ -20,13 +20,13 @@ This class implements the singleton pattern, so to get the Jutilas instance you 
 * [***Files***](#files)
   * [void copyFile(String filePath, String toPath, CopyOption... copyOptions)](#void-copyfilestring-filepath-string-topath-copyoption-copyoptions)
   * [void renameFile(String filePath, String newName)](#void-renamefilestring-filepath-string-newname)
-  * [String readFile(String filePath)](#)
-  * [String readFile(File file)](#)
-  * [String readRandomAccessFile(File file)](#)
-  * [String getLastRowsFile(String filePath, int numRows)](#)
-  * [void recursiveDelete(String filePath)](#)
-  * [void emptyDirectory(String... path)](#)
-  * [boolean isEmptyDirectory(File file)](#)
+  * [String readFile(String filePath)](#string-readfilestring-filepath)
+  * [String readFile(File file)](#string-readfilefile-file)
+  * [String readRandomAccessFile(File file)](#string-readrandomaccessfilefile-file)
+  * [String getLastRowsFile(String filePath, int numRows)](#string-getlastrowsfilestring-filepath-int-numrows)
+  * [void recursiveDelete(String filePath)](#void-recursivedeletestring-filepath)
+  * [void emptyDirectory(String... path)](#void-emptydirectorystring-path)
+  * [boolean isEmptyDirectory(File file)](#boolean-isemptydirectoryfile-file)
 
 
 ***
