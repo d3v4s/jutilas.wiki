@@ -25,12 +25,145 @@ This class implements the singleton pattern, so to get the JutilasSys instance y
 
 ### Get
 
+#### `String getRunPath()`
+
+This method get the directory where the app was run.
+
+**Returns**:
+Return the String path to directory
+
+> Example:
+> ```java
+> String runPath = JutilasSys.getInstance().getRunPath();
+> ```
+
+***
+
+#### `String getOsName()`
+
+This method get the OS name.
+
+**Returns**:
+Return the String containing the OS name
+
+> Example:
+> ```java
+> String osName = JutilasSys.getInstance().getOsName();
+> ```
+
+***
+
+#### `String getOsArch()`
+
+This method get the architecture of OS.
+
+**Returns**:
+Return the String containing the OS architecture
+
+> Example:
+> ```java
+> String osArch = JutilasSys.getInstance().getOsArch();
+> ```
+
+***
+
+#### `String getOsUser()`
+
+This method get the user of OS, that executed the app.
+
+**Returns**:
+Return the String containing username
+
+> Example:
+> ```java
+> String username = JutilasSys.getInstance().getOsUser();
+> ```
+
+***
+
+#### `String getPathUsrHome()`
+
+This method get the path to user home.
+
+**Returns**:
+Return the String containing path to user home
+
+> Example:
+> ```java
+> String userHome = JutilasSys.getInstance().getPathUsrHome();
+> ```
+
 ***
 
 ### OS
 
+#### `boolean isLinux()`
+
+This method check if OS is GNU/Linux.
+
+**Returns**:
+Return true if OS is GNU/Linux, false otherwise
+
+> Example:
+> ```java
+> if (JutilasSys.getInstance().isLinux()) {
+>	// your code
+> }
+> ```
+
+***
+
+#### `boolean isMac()`
+
+This method check if OS is MacOS.
+
+**Returns**:
+Return true if OS is MacOS, false otherwise
+
+> Example:
+> ```java
+> if (JutilasSys.getInstance().isMac()) {
+>	// your code
+> }
+> ```
+
+***
+
+#### `boolean isWindows()`
+
+This method check if OS is Windows.
+
+**Returns**:
+Return true if OS is Windows, false otherwise
+
+> Example:
+> ```java
+> if (JutilasSys.getInstance().isWindows()) {
+>	// your code
+> }
+> ```
+
 ***
 
 ### Others
+
+#### `double getSystemLoadAverage(int timeSleep)`
+> `throws IOException`
+
+This method calculate the load average of OS.
+
+**Returns**:
+Return the system load average calculated.
+
+**Parameters**:
+* **timeSleep**, waiting time to compare load
+
+**Exceptions**:
+* **IOException**, exception raised if the system call return a I/O error
+
+> Example:
+> ```java
+> double loadAverage = JutilasSys.getInstance().getSystemLoadAverage(1000);
+> ```
 
 ***

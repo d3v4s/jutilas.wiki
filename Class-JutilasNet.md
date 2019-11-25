@@ -12,7 +12,7 @@ This class implements the singleton pattern, so to get the JutilasNet instance y
 #### `public ServerSocket createServerSocket(int... portList)`
 > `throws NetworkExcepiton`
 
-This method create a local socket with first available 
+This method create a local socket with first available.
 
 **Returns**:
 Return the ServerSocket created.
@@ -32,7 +32,7 @@ Return the ServerSocket created.
 
 #### `boolean isAvailablePort(int port)`
 
-This check if the port passed is available 
+This check if the port passed is available.
 
 **Returns**:
 Return true if the port is available, false otherwise.
@@ -42,7 +42,9 @@ Return true if the port is available, false otherwise.
 
 > Example:
 > ```java
-> ServerSocket serverSocket = JutilasNet.getInstance().isAvailablePort(8080);
+> if (JutilasNet.getInstance().isAvailablePort(8080)) {
+>	// your code
+> }
 > ```
 
 ***
