@@ -1,4 +1,4 @@
-# Welcome to the jutilas wiki!
+# JUTILAS WIKI
 
 Jutilas is a utils Java library, designed to help develop a java-based application.
 
