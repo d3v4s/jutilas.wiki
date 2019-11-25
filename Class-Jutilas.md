@@ -6,12 +6,12 @@ This class implements the singleton pattern, so to get the Jutilas instance you 
 
 ## Methods
 * [void sortIgnoreCase(List&lt;String&gt; list)](#void-sortignorecaseliststring-list)
-* [boolean openBrowser(String URL) throws IOException, URISyntaxException](#boolean-openbrowserstring-url-throws-ioexception-urisyntaxexception)
-* [void setConf(String filePath, String param, String value, String head) throws FileException](#public-void-setconfstring-filepath-string-param-string-value-string-head-throws-fileexception)
+* [boolean openBrowser(String URL) throws IOException, URISyntaxException](#boolean-openbrowserstring-url)
+* [void setConf(String filePath, String param, String value, String head) throws FileException](#void-setconfstring-filepath-string-param-string-value-string-head)
 
 ***
 
-### ```void sortIgnoreCase(List<String>; list)```
+### ```void sortIgnoreCase(List<String> list)```
 This method order a String list while ignoring the difference between upper and lower case.
 
 > Example:
@@ -23,10 +23,15 @@ This method order a String list while ignoring the difference between upper and 
 
 ***
 
-### ```boolean openBrowser(String URL) throws IOException, URISyntaxException```
+### ```boolean openBrowser(String URL)```
+> throws IOException, URISyntaxException
+
 This method opens the default browser of the operating system, which will load the _URL_ passed as an argument.
 
-**Parameters**:
+**Return:**  
+Return true if success, false if ```java.awt.Desktop``` is not supported.
+
+**Parameters:**
 * **URL**, url to be open in browser
 
 **Exceptions**:
@@ -40,7 +45,9 @@ This method opens the default browser of the operating system, which will load t
 
 ***
 
-### ```public void setConf(String filePath, String param, String value, String head) throws FileException```
+### ```void setConf(String filePath, String param, String value, String head)```
+> throws FileException
+
 This method sets a configuration, based on key and value, and saves it to the file.
 
 **Parameters**:
