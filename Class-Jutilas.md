@@ -15,7 +15,7 @@ This class implements the singleton pattern, so to get the Jutilas instance you 
 
 * [***System***](#system)
   * [boolean openBrowser(String URL)](#boolean-openbrowserstring-url)
-  * [boolean openFileFromOS(String... path)](#void-openfilefromosstring-path)
+  * [boolean openFileFromOS(String... path)](#boolean-openfilefromosstring-path)
 
 * [***Files***](#files)
   * [void copyFile(String filePath, String toPath, CopyOption... copyOptions)](#void-copyfilestring-filepath-string-topath-copyoption-copyoptions)
