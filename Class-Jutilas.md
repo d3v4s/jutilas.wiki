@@ -342,3 +342,5 @@ Return true if the directory is empty, otherwise false.
 > ```java
 > Jutilas.getInstance().isEmptyDirectory("path/to/dir");
 > ```
+
+***

@@ -5,28 +5,32 @@ This class implements the singleton pattern, so to get the JutilasSys instance y
 > Example: `JutilasSys.getInstance()`.
 
 ## Methods
-* [public ServerSocket createServerSocket(int... portList) throws NetworkExcepiton](#public-serversocket-createserversocketint-portlist-throws-networkexcepiton)
+
+* [***Get***](#get)
+  * [String getRunPath()]()
+  * [String getOsName()]()
+  * [String getOsArch()]()
+  * [String getOsUser()]()
+  * [String getPathUsrHome()]()
+
+* [***OS***](#os)
+  * [boolean isLinux()]()
+  * [boolean isMac()]()
+  * [boolean isWindows()]()
+
+* [***Others***](#others)
+  * [double getSystemLoadAverage(int timeSleep)]()
 
 ***
 
-#### `public ServerSocket createServerSocket(int... portList)`
-> `throws NetworkExcepiton`
+### Get
 
-This method create a local socket with first available 
+***
 
-**Parameters**:
-* **portList**, list of ports where can try to create a socket
+### OS
 
-**Returns**:
-Return the ServerSocket created.
+***
 
-**Exceptions**:
-* **NetworkExcepiton**, exception raised if past url syntax is not correct
-* **IOException**, exception raised if no ports is available
-
-> Example:
-> ```java
-> ServerSocket serverSocket = JutilasNet.getInstance().createServerSocket(8080, 8585, 4545, 7070);
-> ```
+### Others
 
 ***

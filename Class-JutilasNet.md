@@ -14,19 +14,35 @@ This class implements the singleton pattern, so to get the JutilasNet instance y
 
 This method create a local socket with first available 
 
-**Parameters**:
-* **portList**, list of ports where can try to create a socket
-
 **Returns**:
 Return the ServerSocket created.
 
+**Parameters**:
+* **portList**, list of ports where can try to create a socket
+
 **Exceptions**:
-* **NetworkExcepiton**, exception raised if past url syntax is not correct
-* **IOException**, exception raised if no ports is available
+* **NetworkExcepiton**, exception raised if no ports available
 
 > Example:
 > ```java
 > ServerSocket serverSocket = JutilasNet.getInstance().createServerSocket(8080, 8585, 4545, 7070);
+> ```
+
+***
+
+#### `boolean isAvailablePort(int port)`
+
+This check if the port passed is available 
+
+**Returns**:
+Return true if the port is available, false otherwise.
+
+**Parameters**:
+* **port**, port to be checked
+
+> Example:
+> ```java
+> ServerSocket serverSocket = JutilasNet.getInstance().isAvailablePort(8080);
 > ```
 
 ***
