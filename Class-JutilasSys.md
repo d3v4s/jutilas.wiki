@@ -1,6 +1,9 @@
 # JutilasSys
 
-JutilasSys is the class that contains the methods to interact with the operating system.  
+> Package [jutilas.core](https://github.com/d3v4s/jutilas/tree/master/jutilas/src/jutilas/core)  
+> File [JutilasSys.java](https://github.com/d3v4s/jutilas/blob/master/jutilas/src/jutilas/core/JutilasSys.java)
+
+JutilasSys is the class that contains the methods to get the info of operating system.  
 This class implements the singleton pattern, so to get the JutilasSys instance you need to use the `getInstance()` method.
 > Example: `JutilasSys.getInstance()`.
 
