@@ -16,7 +16,7 @@ This class implements the singleton pattern, so to get the JutilasSys instance y
   * [String getOsUser()](#string-getosuser)
   * [String getPathUsrHome()](#string-getpathusrhome)
 
-* [***OS***](#os)
+* [***OS TYPE***](#os-type)
   * [boolean isLinux()](#boolean-islinux)
   * [boolean isMac()](#boolean-ismac)
   * [boolean isWindows()](#boolean-iswindows)
@@ -98,7 +98,7 @@ Return the String containing path to user home
 
 ***
 
-### OS
+### OS TYPE
 
 #### `boolean isLinux()`
 
