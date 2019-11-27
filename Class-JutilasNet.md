@@ -26,7 +26,7 @@ Return the ServerSocket created.
 * **portList**, list of ports where can try to create a socket
 
 **Exceptions**:
-* **NetworkExcepiton**, exception raised if no ports available
+* **NetworkExcepiton**, exception thrown if no ports available
 
 > Example:
 > ```java

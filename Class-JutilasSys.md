@@ -150,7 +150,7 @@ Return the system load average calculated.
 * **timeSleep**, waiting time to compare load
 
 **Exceptions**:
-* **IOException**, exception raised if the system call return a I/O error
+* **IOException**, exception thrown if the system call return a I/O error
 
 > Example:
 > ```java

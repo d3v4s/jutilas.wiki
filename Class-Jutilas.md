@@ -60,7 +60,7 @@ Use the class `java.util.Properties`.
 * **head**, header to be inserted in the file
 
 **Exceptions:**
-* **FileException**, exception raised if an I/O error is returned while working on the file
+* **FileException**, exception thrown if an I/O error is returned while working on the file
 
 > Example:
 > ```java
@@ -81,7 +81,7 @@ Return the value of configuration required.
 * **param**, key of configuration to be get
 
 **Exceptions:**
-* **FileException**, exception raised if an I/O error is returned while working on the file
+* **FileException**, exception thrown if an I/O error is returned while working on the file
 
 > Example:
 > ```java
@@ -110,7 +110,7 @@ This method restart the java application.
 Use the class `java.util.Properties`.
 
 **Exceptions:**
-* **IOException**, exception raised if an I/O error is returned while restart the app
+* **IOException**, exception thrown if an I/O error is returned while restart the app
 
 > Example:
 > ```java
@@ -133,8 +133,8 @@ Return true if success, false if `java.awt.Desktop` is not supported.
 * **URL**, url to be open in browser
 
 **Exceptions:**
-* **URISyntaxException**, exception raised if past url syntax is not correct
-* **IOException**, exception raised if the call to the operating system returns an input/output error
+* **URISyntaxException**, exception thrown if past url syntax is not correct
+* **IOException**, exception thrown if the call to the operating system returns an input/output error
 
 > Example:
 > ```java
@@ -153,7 +153,7 @@ Return true if success, false if `java.awt.Desktop` is not supported.
 * **path**, path to file to be opened
 
 **Exceptions:**
-* **IOException**, exception raised if the call to the operating system returns an input/output error
+* **IOException**, exception thrown if the call to the operating system returns an input/output error
 
 > Example:
 > ```java
@@ -175,7 +175,7 @@ This method copy a file.
 * **copyOptions***, copy options to pass to the function `Files.copy()`
 
 **Exceptions:**
-* **FileException**, exception raised if the copy of the file returns a I/O errors
+* **FileException**, exception thrown if the copy of the file returns a I/O errors
 
 > Example:
 > ```java
@@ -192,7 +192,7 @@ This method rename a file.
 * **newName**, new file name
 
 **Exceptions:**
-* **FileException**, exception raised if the raname of the file returns a I/O errors
+* **FileException**, exception thrown if the raname of the file returns a I/O errors
 
 > Example:
 > ```java
@@ -211,7 +211,7 @@ Return a String containing the read text.
 * **filePath**, path to file to be read
 
 **Exceptions:**
-* **FileException**, exception raised if reading the file returns a I/O errors
+* **FileException**, exception thrown if reading the file returns a I/O errors
 
 > Example:
 > ```java
@@ -230,7 +230,7 @@ Return a String containing the read text.
 * **file**, file to be read
 
 **Exceptions:**
-* **FileException**, exception raised if reading the file returns a I/O errors
+* **FileException**, exception thrown if reading the file returns a I/O errors
 
 > Example:
 > ```java
@@ -250,7 +250,7 @@ Return a String containing the read text.
 * **file**, file to be read
 
 **Exceptions:**
-* **FileException**, exception raised if reading the file returns a I/O errors
+* **FileException**, exception thrown if reading the file returns a I/O errors
 
 > Example:
 > ```java
@@ -271,7 +271,7 @@ Return a String containing the last row of file.
 * **numRows**, number of last rows to be read
 
 **Exceptions:**
-* **FileException**, exception raised if reading the file returns a I/O errors
+* **FileException**, exception thrown if reading the file returns a I/O errors
 
 > Example:
 > ```java
