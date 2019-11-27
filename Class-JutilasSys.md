@@ -40,8 +40,6 @@ Return the String path to directory
 > String runPath = JutilasSys.getInstance().getRunPath();
 > ```
 
-***
-
 #### `String getOsName()`
 
 This method get the OS name.
@@ -53,8 +51,6 @@ Return the String containing the OS name
 > ```java
 > String osName = JutilasSys.getInstance().getOsName();
 > ```
-
-***
 
 #### `String getOsArch()`
 
@@ -68,8 +64,6 @@ Return the String containing the OS architecture
 > String osArch = JutilasSys.getInstance().getOsArch();
 > ```
 
-***
-
 #### `String getOsUser()`
 
 This method get the user of OS, that executed the app.
@@ -81,8 +75,6 @@ Return the String containing username
 > ```java
 > String username = JutilasSys.getInstance().getOsUser();
 > ```
-
-***
 
 #### `String getPathUsrHome()`
 
@@ -114,8 +106,6 @@ Return true if OS is GNU/Linux, false otherwise
 > }
 > ```
 
-***
-
 #### `boolean isMac()`
 
 This method check if OS is MacOS.
@@ -129,8 +119,6 @@ Return true if OS is MacOS, false otherwise
 >	// your code
 > }
 > ```
-
-***
 
 #### `boolean isWindows()`
 

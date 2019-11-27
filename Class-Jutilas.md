@@ -47,8 +47,6 @@ This method order a String list while ignoring the difference between upper and 
 > Jutilas.getInstance().sortIgnoreCase(list);
 > ```
 
-***
-
 #### `void setConf(String filePath, String param, String value, String head)`
 > `throws FileException`
 
@@ -68,8 +66,6 @@ Use the class `java.util.Properties`.
 > ```java
 > Jutilas.getInstance().setConf("app.conf", "key", "val", "Configuration file");
 > ```
-
-***
 
 #### `String getConf(String filePath, String param)`
 > `throws FileException`
@@ -92,8 +88,6 @@ Return the value of configuration required.
 > String conf = Jutilas.getInstance().getConf("app.conf", "key");
 > ```
 
-***
-
 #### `String getStringPath(String... path)`
 
 This method create a path formatted for OS.
@@ -108,8 +102,6 @@ Return the string of the path formatted for OS.
 > ```java
 > String path  = Jutilas.getInstance().getStringPath("path", "to", "file", "file.txt");
 > ```
-
-***
 
 #### `void restartApp()`
 > `throws IOException`
@@ -148,8 +140,6 @@ Return true if success, false if `java.awt.Desktop` is not supported.
 > ```java
 > Jutilas.getInstance().openBrowser("https://github.com/d3v4s");
 > ```
-
-***
 
 #### `boolean openFileFromOS(String... path)`
 > `throws IOException`
@@ -192,8 +182,6 @@ This method copy a file.
 > Jutilas.getInstance().copyFile("path/from/file.txt", "path/to/file.txt");
 > ```
 
-***
-
 #### `void renameFile(String filePath, String newName)`
 > `throws FileException`
 
@@ -210,8 +198,6 @@ This method rename a file.
 > ```java
 > Jutilas.getInstance().renameFile("my/dir/file.txt", "new_name.txt");
 > ```
-
-***
 
 #### `String readFile(String filePath)`
 > `throws FileException`
@@ -231,8 +217,6 @@ Return a String containing the read text.
 > ```java
 > String txt = Jutilas.getInstance().readFile("my/dir/file.txt");
 > ```
-
-***
 
 #### `String readFile(File file)`
 > `throws FileException`
@@ -254,8 +238,6 @@ Return a String containing the read text.
 > String txt = Jutilas.getInstance().readFile(file);
 > ```
 
-***
-
 #### `String readRandomAccessFile(File file)`
 > `throws FileException`
 
@@ -275,8 +257,6 @@ Return a String containing the read text.
 > File file = new File("path/to/file.txt");
 > String txt = Jutilas.getInstance().readRandomAccessFile(file);
 > ```
-
-***
 
 #### `String getLastRowsFile(String filePath, int numRows)`
 > `throws FileException`
@@ -298,8 +278,6 @@ Return a String containing the last row of file.
 > String txt = Jutilas.getInstance().getLastRowsFile("path/to/file.txt", 50);
 > ```
 
-***
-
 #### `void recursiveDelete(String filePath)`
 
 This method delete files, instead if a directory recursively deletes all the files and directories inside it.
@@ -315,8 +293,6 @@ Return a String containing the last row of file.
 > Jutilas.getInstance().recursiveDelete("path/to/dir");
 > ```
 
-***
-
 #### `void emptyDirectory(String... path)`
 > `throws FileException`
 
@@ -329,8 +305,6 @@ This method delete all files and directories,inside the directory path passed.
 > ```java
 > Jutilas.getInstance().emptyDirectory("path/to/dir");
 > ```
-
-***
 
 #### `boolean isEmptyDirectory(File file)`
 
