@@ -3,7 +3,7 @@
 > Package [jutilas.core](https://github.com/d3v4s/jutilas/tree/master/jutilas/src/jutilas/core)  
 > File [Jutilas.java](https://github.com/d3v4s/jutilas/blob/master/jutilas/src/jutilas/core/Jutilas.java)
 
-Jutilas is the class that contains the generic functions to develop an application.
+Jutilas is the class that contains the generic functions to develop an application.  
 This class implements the singleton pattern, so to get the Jutilas instance you need to use the `getInstance()` method.
 > Example: `Jutilas.getInstance()`.
 
@@ -37,6 +37,7 @@ This class implements the singleton pattern, so to get the Jutilas instance you 
 ### Varius
 
 #### `void sortIgnoreCase(List<String> list)`
+
 This method order a String list while ignoring the difference between upper and lower case.
 
 > Example:
@@ -61,7 +62,7 @@ Use the class `java.util.Properties`.
 * **head**, header to be inserted in the file
 
 **Exceptions:**
-* **FileException**,  exception raised if an I/O error is returned while working on the file
+* **FileException**, exception raised if an I/O error is returned while working on the file
 
 > Example:
 > ```java
@@ -84,7 +85,7 @@ Return the value of configuration required.
 * **param**, key of configuration to be get
 
 **Exceptions:**
-* **FileException**,  exception raised if an I/O error is returned while working on the file
+* **FileException**, exception raised if an I/O error is returned while working on the file
 
 > Example:
 > ```java
@@ -117,7 +118,7 @@ This method restart the java application.
 Use the class `java.util.Properties`.
 
 **Exceptions:**
-* **IOException**,  exception raised if an I/O error is returned while restart the app
+* **IOException**, exception raised if an I/O error is returned while restart the app
 
 > Example:
 > ```java

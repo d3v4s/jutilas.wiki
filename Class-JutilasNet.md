@@ -3,7 +3,7 @@
 > Package [jutilas.core](https://github.com/d3v4s/jutilas/tree/master/jutilas/src/jutilas/core)  
 > File [JutilasNet.java](https://github.com/d3v4s/jutilas/blob/master/jutilas/src/jutilas/core/JutilasNet.java)
 
-JutilasNet is the class that contains the networking methods.
+JutilasNet is the class that contains the networking methods.  
 This class implements the singleton pattern, so to get the JutilasNet instance you need to use the `getInstance()` method.
 > Example: `JutilasNet.getInstance()`.
 
