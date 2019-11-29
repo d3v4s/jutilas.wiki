@@ -22,6 +22,7 @@ This class implements the singleton pattern, so to get the JutilasSys instance y
   * [boolean isWindows()](#boolean-iswindows)
 
 * [***Others***](#others)
+  * [String getSystemInfo(Double sysAvrg)(#)
   * [double getSystemLoadAverage(int timeSleep)](#double-getsystemloadaverageint-timesleep)
 
 ***
@@ -137,6 +138,29 @@ Return true if OS is Windows, false otherwise
 ***
 
 ### Others
+
+#### `String getSystemInfo(Double sysAvrg)`
+
+This method get a string with the system info.
+
+**Returns**:
+Return the system info. The output format like this:  
+> ```
+> OS: linux
+> Arch: amd64
+> User: devas
+> CPU: 12%
+> ```
+
+**Parameters**:
+* **sysAvrg**, if you have already calculate the system
+load average, then pass it, otherwise pass null and it
+will be calculated automatically.
+
+> Example:
+> ```java
+> String sysInfo = JutilasSys.getInstance().getSystemInfo(null);
+> ```
 
 #### `double getSystemLoadAverage(int timeSleep)`
 > `throws IOException`
