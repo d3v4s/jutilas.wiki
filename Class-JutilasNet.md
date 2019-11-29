@@ -1,7 +1,7 @@
 # JutilasNet
 
-> Package [jutilas.core](https://github.com/d3v4s/jutilas/tree/master/jutilas/src/jutilas/core)  
-> File [JutilasNet.java](https://github.com/d3v4s/jutilas/blob/master/jutilas/src/jutilas/core/JutilasNet.java)
+> Package [jutilas.utils](https://github.com/d3v4s/jutilas/tree/master/jutilas/src/jutilas/utils)  
+> File [JutilasNet.java](https://github.com/d3v4s/jutilas/blob/master/jutilas/src/jutilas/utils/JutilasNet.java)
 
 JutilasNet is the class that contains the networking methods.  
 This class implements the singleton pattern, so to get the JutilasNet instance you need to use the `getInstance()` method.
@@ -9,7 +9,7 @@ This class implements the singleton pattern, so to get the JutilasNet instance y
 
 ## Methods
 
-* [public ServerSocket createServerSocket(int... portList) throws NetworkExcepiton](#public-serversocket-createserversocketint-portlist
+* [public ServerSocket createServerSocket(int... portList) throws NetworkExcepiton](#public-serversocket-createserversocketint-portlist)
 * [boolean isAvailablePort(int port)](#boolean-isavailableportint-port)
 
 ***

@@ -1,7 +1,7 @@
 # Jutilas
 
-> Package [jutilas.core](https://github.com/d3v4s/jutilas/tree/master/jutilas/src/jutilas/core)  
-> File [Jutilas.java](https://github.com/d3v4s/jutilas/blob/master/jutilas/src/jutilas/core/Jutilas.java)
+> Package [jutilas.utils](https://github.com/d3v4s/jutilas/tree/master/jutilas/src/jutilas/utils)  
+> File [Jutilas.java](https://github.com/d3v4s/jutilas/blob/master/jutilas/src/jutilas/utils/Jutilas.java)
 
 Jutilas is the class that contains the generic functions to develop an application.  
 This class implements the singleton pattern, so to get the Jutilas instance you need to use the `getInstance()` method.

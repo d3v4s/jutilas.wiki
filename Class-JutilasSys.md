@@ -1,7 +1,7 @@
 # JutilasSys
 
-> Package [jutilas.core](https://github.com/d3v4s/jutilas/tree/master/jutilas/src/jutilas/core)  
-> File [JutilasSys.java](https://github.com/d3v4s/jutilas/blob/master/jutilas/src/jutilas/core/JutilasSys.java)
+> Package [jutilas.utils](https://github.com/d3v4s/jutilas/tree/master/jutilas/src/jutilas/utils)  
+> File [JutilasSys.java](https://github.com/d3v4s/jutilas/blob/master/jutilas/src/jutilas/utils/JutilasSys.java)
 
 JutilasSys is the class that contains the methods to get the info of operating system.  
 This class implements the singleton pattern, so to get the JutilasSys instance you need to use the `getInstance()` method.
@@ -22,7 +22,7 @@ This class implements the singleton pattern, so to get the JutilasSys instance y
   * [boolean isWindows()](#boolean-iswindows)
 
 * [***Others***](#others)
-  * [String getSystemInfo(Double sysAvrg)(#string-getsysteminfodouble-sysavrg)
+  * [String getSystemInfo(Double sysAvrg)](#string-getsysteminfodouble-sysavrg)
   * [double getSystemLoadAverage(int timeSleep)](#double-getsystemloadaverageint-timesleep)
 
 ***
