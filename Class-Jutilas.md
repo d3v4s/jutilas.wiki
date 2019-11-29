@@ -9,18 +9,18 @@ This class implements the singleton pattern, so to get the Jutilas instance you 
 
 ## Methods
 
-* [***Varius***](#varius)
+* [**Varius**](#varius)
   * [void sortIgnoreCase(List&lt;String&gt; list)](#void-sortignorecaseliststring-list)
   * [void setConf(String filePath, String param, String value, String head)](#void-setconfstring-filepath-string-param-string-value-string-head)
   * [String getConf(String filePath, String param)](#string-getconfstring-filepath-string-param)
   * [String getStringPath(String... path)](#string-getstringpathstring-path)
   * [void restartApp()](#void-restartapp)
 
-* [***System***](#system)
+* [**System**](#system)
   * [boolean openBrowser(String URL)](#boolean-openbrowserstring-url)
   * [boolean openFileFromOS(String... path)](#boolean-openfilefromosstring-path)
 
-* [***Files***](#files)
+* [**Files**](#files)
   * [void copyFile(String filePath, String toPath, CopyOption... copyOptions)](#void-copyfilestring-filepath-string-topath-copyoption-copyoptions)
   * [void renameFile(String filePath, String newName)](#void-renamefilestring-filepath-string-newname)
   * [String readFile(String filePath)](#string-readfilestring-filepath)
