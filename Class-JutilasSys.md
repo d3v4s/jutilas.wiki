@@ -153,7 +153,7 @@ Return the system info. The output format like this:
 > ```
 
 **Parameters**:
-* **sysAvrg**, if you have already calculate the system
+* **sysAvrg**, if you have already calculate the cpu
 load average, then pass it, otherwise pass null and it
 will be calculated automatically.
 
