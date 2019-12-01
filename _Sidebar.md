@@ -11,3 +11,8 @@
 
 ## [Interfaces](Interfaces):
 * [JutilasFunction](Interfaces#jutilasfunction)
+
+***
+
+# Downloads
+* [Releases](https://github.com/d3v4s/jutilas/releases)

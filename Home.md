@@ -2,7 +2,7 @@
 
 Jutilas is a utils Java library, designed to help develop a java-based application.
 
-Download ~~[releases](https://github.com/d3v4s/jutilas/releases)~~.
+Download [releases](https://github.com/d3v4s/jutilas/releases).
 
 ## [Classes](Classes):
 * [Jutilas](Class-Jutilas)
