@@ -4,14 +4,14 @@ Jutilas is a utils Java library, designed to help develop a java-based applicati
 
 Download ~~[releases](https://github.com/d3v4s/jutilas/releases)~~.
 
-## [Classes](https://github.com/d3v4s/jutilas/wiki/Classes):
-* [Jutilas](https://github.com/d3v4s/jutilas/wiki/Class-Jutilas)
-* [JutilasNet](https://github.com/d3v4s/jutilas/wiki/Class-JutilasNet)
-* [JutilasSys](https://github.com/d3v4s/jutilas/wiki/Class-JutilasSys)
+## [Classes](Classes):
+* [Jutilas](Class-Jutilas)
+* [JutilasNet](Class-JutilasNet)
+* [JutilasSys](Class-JutilasSys)
 
-## [Exceptions](https://github.com/d3v4s/jutilas/wiki/Exceptions):
-* [FileException](https://github.com/d3v4s/jutilas/wiki/Exceptions#fileexception)
-* [NetworkExcepiton](https://github.com/d3v4s/jutilas/wiki/Exceptions#networkexception)
+## [Exceptions](Exceptions):
+* [FileException](Exceptions#fileexception)
+* [NetworkExcepiton](Exceptions#networkexception)
 
-## [Interfaces](https://github.com/d3v4s/jutilas/wiki/Interfaces):
-* [JutilasFunction](https://github.com/d3v4s/jutilas/wiki/Interfaces#jutilasfunction)
+## [Interfaces](Interfaces):
+* [JutilasFunction](Interfaces#jutilasfunction)

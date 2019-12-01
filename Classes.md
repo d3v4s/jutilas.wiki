@@ -1,5 +1,5 @@
 # Jutilas Classes
 
-* [Jutilas](https://github.com/d3v4s/jutilas/wiki/Class-Jutilas)
-* [JutilasNet](https://github.com/d3v4s/jutilas/wiki/Class-JutilasNet)
-* [JutilasSys](https://github.com/d3v4s/jutilas/wiki/Class-JutilasSys)
+* [Jutilas](Class-Jutilas)
+* [JutilasNet](Class-JutilasNet)
+* [JutilasSys](Class-JutilasSys)
